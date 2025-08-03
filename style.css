@@ -1,0 +1,26 @@
+body {
+    background-image: url(assets/background_image.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+}
+
+#container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* border: 2px solid black; */
+    height: 50vh;
+}
+
+#clock {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 6.5rem;
+    font-weight: bold;
+    text-align: center;
+    color: rgb(30, 173, 198);
+    font-style: italic;
+    background-color: hsla(230, 56%, 42%, 0.3);
+}
